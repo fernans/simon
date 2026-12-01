@@ -1,0 +1,13 @@
+
+<manifest>
+		<application>
+
+<!--activity android:theme="@style/Theme.Transparent" -->
+			<activity>
+				<intent-filter>
+        					<action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+   				</intent-filter>
+    				<meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" android:file="assets/usb_device_filter.xml" />
+			</activity>
+		</application>
+	</manifest>

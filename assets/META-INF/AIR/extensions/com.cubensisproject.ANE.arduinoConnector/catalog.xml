@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding ="utf-8"?>
+<swc xmlns="http://www.adobe.com/flash/swccatalog/9">
+  <versions>
+    <swc version="1.2" />
+    <flex version="4.6.0" build="23201" minimumSupportedVersion="3.0.0" />
+  </versions>
+  <features>
+    <feature-script-deps />
+    <feature-files />
+  </features>
+  <libraries>
+    <library path="library.swf">
+      <script name="_6e9bfeef06bd971af1392d1bc693d93f7394489e1ad11cd19dadc55c6029f1bd_flash_display_Sprite" mod="1357313261574" signatureChecksum="3161553967" >
+        <def id="_6e9bfeef06bd971af1392d1bc693d93f7394489e1ad11cd19dadc55c6029f1bd_flash_display_Sprite" /> 
+        <dep id="flash.system:Security" type="e" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="flash.display:Sprite" type="i" /> 
+      </script>
+      <script name="com/cubensisproject/ANE/arduinoConnector/ArduinoConnector" mod="1357313261215" signatureChecksum="1229313085" >
+        <def id="com.cubensisproject.ANE.arduinoConnector:ArduinoConnector" /> 
+        <dep id="flash.utils:ByteArray" type="e" /> 
+        <dep id="flash.external:ExtensionContext" type="e" /> 
+        <dep id="flash.events:IEventDispatcher" type="s" /> 
+        <dep id="flash.utils:ByteArray" type="s" /> 
+        <dep id="flash.external:ExtensionContext" type="s" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="flash.events:EventDispatcher" type="i" /> 
+      </script>
+      <digests>
+        <digest type="SHA-256" signed="false" value="e5c5f9be70a2226cc642c417d9971db275fa1d1d88c245faa2f6153ed9206345"   />
+      </digests>
+    </library>
+  </libraries>
+  <files>
+  </files>
+</swc>

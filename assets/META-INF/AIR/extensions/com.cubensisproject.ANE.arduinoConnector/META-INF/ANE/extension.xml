@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension xmlns="http://ns.adobe.com/air/extension/2.5">
+	<id>com.cubensisproject.ANE.arduinoConnector</id>
+	<versionNumber>1.0.0</versionNumber>
+	<platforms>
+	    <platform name="Android-ARM"> 
+            		<applicationDeployment> 
+               		 <nativeLibrary>ArduinoConnector.jar</nativeLibrary> 
+               		 <initializer>com.cubensisproject.ANE.arduinoConnector.ArduinoConnectorExtension</initializer> 
+                		<finalizer>com.cubensisproject.ANE.arduinoConnector.ArduinoConnectorExtension</finalizer>
+           		 </applicationDeployment>
+       	    </platform>
+	    <platform name="Windows-x86"> 
+            		<applicationDeployment> 
+               		 <nativeLibrary>ArduinoConnector.dll</nativeLibrary> 
+               		 <initializer>initializer</initializer>
+                		<finalizer>finalizer</finalizer>
+           		 </applicationDeployment>
+       	    </platform>
+	</platforms>
+</extension>
