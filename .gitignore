@@ -1,0 +1,40 @@
+# Reference copies and backups (never published)
+Copia de */
+Backup_old/
+.git/
+.svn/
+**/node_modules/
+
+# Large files (>100 MB) are published only as a GitHub Release asset
+/docs/pantallas_ballantines/pantalla_06_FRONT.psd
+/docs/pantallas_ballantines.rar
+/docs/pantallas_ballantines/FONDO_960x540.flv
+/docs/video_jpgs/fondo_jpgs_960x540.zip
+/simon - copia.fla
+/simon.fla
+/videoFondoJpg.swf
+/videoFondo.swf
+/assets/videoFondo.swf
+/videoFondo.flv
+
+# System, IDE and temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.user
+*.suo
+.vs/
+.idea/
+*.tmp
+*.bak
+
+# Loose credentials and key material
+.env
+.git-credentials
+credentials*
+*.pem
+*.p12
+*.pfx
+*.key
+*.mobileprovision
+*.keystore
